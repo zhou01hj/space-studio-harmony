@@ -1,0 +1,7 @@
+{
+  "string": [
+    { "name": "module_desc", "value": "空间造物局：可编辑的空间布置与方案管理" },
+    { "name": "EntryAbility_desc", "value": "空间造物局主入口" },
+    { "name": "EntryAbility_label", "value": "空间造物局" }
+  ]
+}
