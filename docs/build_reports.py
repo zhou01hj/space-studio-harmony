@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 
 TEMPLATE = Path(r'E:\liulanqi\鸿蒙高级应用开发工程师认证_期末大作业个人报告模板.docx')
 ROOT = Path(r'E:\harmony_workspace\space_studio')
-OUT_DIR = ROOT / '成员材料'
+OUT_DIR = ROOT
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 BODY = '宋体'
