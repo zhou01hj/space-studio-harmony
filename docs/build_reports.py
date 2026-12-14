@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 
 TEMPLATE = Path(r'E:\liulanqi\鸿蒙高级应用开发工程师认证_期末大作业个人报告模板.docx')
 ROOT = Path(r'E:\harmony_workspace\space_studio')
-OUT_DIR = ROOT / 'docs' / 'reports'
+OUT_DIR = ROOT / '成员材料'
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 BODY = '宋体'
@@ -580,7 +580,9 @@ def build(member):
                     for run in p.runs:
                         if '`' in run.text:
                             run.text = run.text.replace('`', '')
-    out = OUT_DIR / member['filename']
+    out_dir = OUT_DIR / member['dir'] / '个人报告'
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out = out_dir / member['filename']
     doc.save(str(out))
     print('saved', out)
 
@@ -591,6 +593,7 @@ ZHOU = {
     'sid': '20230313131',
     'github': 'zhou01hj',
     'repo': REPO,
+    'dir': '周红杰-20230313131',
     'filename': '鸿蒙高级应用开发工程师认证-20230313131-周红杰-期末大作业报告.docx',
 }
 
@@ -600,6 +603,7 @@ HAN = {
     'sid': '20230313137',
     'github': 'hanjin0410',
     'repo': REPO_HAN,
+    'dir': '韩瑾-20230313137',
     'filename': '鸿蒙高级应用开发工程师认证-20230313137-韩瑾-期末大作业报告.docx',
 }
 
