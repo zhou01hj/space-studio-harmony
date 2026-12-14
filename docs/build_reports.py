@@ -21,7 +21,7 @@ ACCENT = RGBColor(0xF9, 0x73, 0x16)
 GREEN = RGBColor(0x0F, 0x76, 0x6E)
 TEXT_WIDTH = 5.65
 
-REPO = 'https://github.com/zhouhongjie/space-studio-harmony'
+REPO = 'https://github.com/zhou01hj/space-studio-harmony'
 REPO_HAN = REPO
 
 
@@ -418,9 +418,9 @@ def code_section(doc, member):
         body_para(doc, '（5）Git 提交记录', indent=False)
         caption(doc, '表4.1 本人Git提交记录', WD_ALIGN_PARAGRAPH.LEFT)
         rows = [
-            ('9fb091f', 'feat(editor): 实现几何包围盒、命中测试、边界夹取与撤销重做', 'model/Geometry.ets、LayoutEngine.ets、HistoryStack.ets'),
-            ('d8b8a16', 'feat(editor): Canvas 画布、选中拖动、旋转缩放与冲突反馈', 'view/EditorView.ets、components/CanvasThumbnail.ets、Pill.ets'),
-            ('b7bc495', 'test(editor): 增加几何/历史回归与 Hypium 设备侧用例', 'tools/run-core-tests.cjs、ohosTest Geometry/History.test.ets'),
+            ('6cab4e3', 'feat(editor): 实现几何包围盒、命中测试、边界夹取与撤销重做', 'model/Geometry.ets、LayoutEngine.ets、HistoryStack.ets'),
+            ('1f9abd4', 'feat(editor): Canvas 画布、选中拖动、旋转缩放与冲突反馈', 'view/EditorView.ets、components/CanvasThumbnail.ets、Pill.ets'),
+            ('b634433', 'test(editor): 增加几何/历史回归与 Hypium 设备侧用例', 'tools/run-core-tests.cjs、ohosTest Geometry/History.test.ets'),
         ]
         table(doc, ['Commit短哈希', '提交说明', '涉及文件/功能'], rows, [1.05, 2.9, 1.9], 8.8)
         body_para(doc, '个人贡献以 GitHub 实际代码变更及提交记录为准。上述提交均由本人账号完成，报告只列出与本人模块直接相关的 3 次代表性提交。', indent=False)
@@ -442,10 +442,10 @@ def code_section(doc, member):
         body_para(doc, '（5）Git 提交记录', indent=False)
         caption(doc, '表4.1 本人Git提交记录', WD_ALIGN_PARAGRAPH.LEFT)
         rows = [
-            ('1c3c5ff', 'chore: 初始化 SpaceStudio 工程与共享数据模型', '工程配置、Types/Catalog/Theme/PlanStore'),
-            ('cc31bfa', 'feat(plan): 方案业务规则、名称校验与 Preferences 持久化', 'PlanModel/Validator/Service/Repository'),
-            ('4539750', 'feat(ui): 首页、方案库、命名新建与单页壳集成', 'HomeView/PlansView/PlanCard/Index'),
-            ('cb7f246', 'docs: 补充需求说明书、README、架构图、截图与测试记录', 'docs/*、README.md、Plan 测试'),
+            ('d590319', 'chore: 初始化 SpaceStudio 工程与共享数据模型', '工程配置、Types/Catalog/Theme/PlanStore'),
+            ('b476b65', 'feat(plan): 方案业务规则、名称校验与 Preferences 持久化', 'PlanModel/Validator/Service/Repository'),
+            ('b8ca7de', 'feat(ui): 首页、方案库、命名新建与单页壳集成', 'HomeView/PlansView/PlanCard/Index'),
+            ('e3cbe24', 'docs: 补充需求说明书、README、架构图、截图与测试记录', 'docs/*、README.md、Plan 测试'),
         ]
         table(doc, ['Commit短哈希', '提交说明', '涉及文件/功能'], rows, [1.05, 2.9, 1.9], 8.8)
         body_para(doc, '个人贡献以 GitHub 实际代码变更及提交记录为准。上述提交均由本人账号完成，报告只列出与本人模块直接相关的 4 次代表性提交。', indent=False)
@@ -589,7 +589,7 @@ ZHOU = {
     'key': 'zhou',
     'name': '周红杰',
     'sid': '20230313131',
-    'github': 'zhouhongjie',
+    'github': 'zhou01hj',
     'repo': REPO,
     'filename': '鸿蒙高级应用开发工程师认证-20230313131-周红杰-期末大作业报告.docx',
 }
@@ -598,7 +598,7 @@ HAN = {
     'key': 'han',
     'name': '韩瑾',
     'sid': '20230313137',
-    'github': 'hanjin',
+    'github': 'hanjin0410',
     'repo': REPO_HAN,
     'filename': '鸿蒙高级应用开发工程师认证-20230313137-韩瑾-期末大作业报告.docx',
 }
