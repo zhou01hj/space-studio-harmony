@@ -257,14 +257,14 @@ TOTAL 20  PASS 20  FAIL 0
 
 ## 10. Git 协作
 
-仓库：`https://github.com/<GitHub用户名>/space-studio-harmony`（提交作业前请替换为实际仓库地址）
+仓库：`https://github.com/zhou01hj/space-studio-harmony`
 
 成员账号与提交：
 
 | 成员 | GitHub 账号 | 主要提交 |
 |---|---|---|
-| 周红杰 | `【待填写】` | 几何/碰撞/历史栈、编辑器 Canvas 与手势、冲突反馈、测试 |
-| 韩瑾 | `【待填写】` | 工程脚手架、数据模型、方案服务、Preferences、首页/方案库、需求文档 |
+| 周红杰 | `zhou01hj` | 几何/碰撞/历史栈、编辑器 Canvas 与手势、冲突反馈、测试 |
+| 韩瑾 | `Hanjin1024` | 工程脚手架、数据模型、方案服务、Preferences、首页/方案库、需求文档 |
 
 > 所有提交均使用成员本人账号完成；个人报告中的 Commit 短哈希以仓库 `git log` 为准。
 
