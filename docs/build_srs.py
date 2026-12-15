@@ -11,7 +11,7 @@ from docx.enum.text import WD_BREAK
 
 ROOT = Path(r'E:\harmony_workspace\space_studio')
 DOCS = ROOT / 'docs'
-OUT = DOCS / '软件需求说明书-空间造物局.docx'
+OUT = ROOT / '软件需求说明书-空间造物局.docx'
 
 BODY_FONT = '宋体'
 HEAD_FONT = '黑体'
@@ -241,6 +241,15 @@ def build():
         ('Preferences', 'HarmonyOS 轻量级键值持久化能力，本期保存方案 JSON'),
         ('Hypium', 'HarmonyOS 单元测试框架，设备侧测试使用'),
     ], [1.5, 5.3])
+
+    heading(doc, '1.4 项目仓库与账号', 2)
+    table(doc, ['项目', '信息'], [
+        ('GitHub 仓库', 'https://github.com/zhou01hj/space-studio-harmony'),
+        ('周红杰 GitHub 账号', 'zhou01hj（学号 20230313131）'),
+        ('韩瑾 GitHub 账号', 'hanjin0410（学号 20230313137）'),
+        ('协作方式', '一个小组仓库、一个整合工程、一份需求说明书；两位成员分别提交本人负责模块的代码，并在个人报告中说明本人模块'),
+        ('工程入口', 'entry/src/main/ets/pages/Index.ets；核心逻辑测试入口 tools/run-core-tests.cjs'),
+    ], [1.8, 4.5])
 
     heading(doc, '2 项目概述', 1)
     heading(doc, '2.1 业务背景', 2)

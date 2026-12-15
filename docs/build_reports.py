@@ -10,7 +10,7 @@ from docx.oxml.ns import qn
 
 TEMPLATE = Path(r'E:\liulanqi\鸿蒙高级应用开发工程师认证_期末大作业个人报告模板.docx')
 ROOT = Path(r'E:\harmony_workspace\space_studio')
-OUT_DIR = ROOT
+OUT_DIR = ROOT / 'docs' / 'reports'
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 BODY = '宋体'
@@ -580,9 +580,8 @@ def build(member):
                     for run in p.runs:
                         if '`' in run.text:
                             run.text = run.text.replace('`', '')
-    out_dir = OUT_DIR / member['dir'] / '个人报告'
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out = out_dir / member['filename']
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    out = OUT_DIR / member['filename']
     doc.save(str(out))
     print('saved', out)
 
